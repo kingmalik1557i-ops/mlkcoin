@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MLK Mining Bot</title>
+  <style>
+    body {
+      background: linear-gradient(to bottom, #0b0c2d, #1a1b3f);
+      color: #fff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+    }
+
+    #fan {
+      width: 300px;
+      height: 300px;
+      margin: auto;
+      animation: spin 3s linear infinite;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    #total-points {
+      font-size: 28px;
+      margin-top: 15px;
+      color: #00ffff;
+    }
+
+    #tasks {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .task {
+      background: rgba(255,255,255,0.1);
+      padding: 15px;
+      border-radius: 10px;
+      width: 100px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      margin-top: 20px;
+      cursor: pointer;
+      background-color: #00bfff;
+      border: none;
+      border-radius: 5px;
+      color: #fff;
+    }
+
+    button:hover {
+      background-color: #009acd;
+    }
+
+    .footer {
+      margin-top: 30px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>MLK Mining Bot</h1>
+
+  <!-- Fan Image embedded as Base64 -->
+  <img id="fan" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAYAAAA+..." alt="Mining Fan">
+
+  <!-- Points Counter -->
+  <div id="total-points">0.000</div>
+
+  <!-- Tasks -->
+  <div id="tasks">
+    <div class="task">📝 Tasks</div>
+    <div class="task">👥 Mates</div>
+    <div class="task">🏦 Staking</div>
+    <div class="task">🚀 Boost</div>
+  </div>
+
+  <!-- Start Mining Button -->
+  <button onclick="startMining()">Start Mining</button>
+
+  <div class="footer">Powered by MLK Coin</div>
+
+  <script src="mlk.js"></script>
+</body>
+</html>
